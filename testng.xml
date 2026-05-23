@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Loan department">
+<listeners><listener class-name="test.Listeners"/></listeners>
+<parameter name="venkatesh" value="rahulshettyAcademy.com"/><!-- THis parameter is applicable to all test cases f all classes-->
+  <test thread-count="5" name="Personal Loan">
+  <parameter name="loanWeb" value="Personal Loan canaraBankWebsite.com"></parameter><!-- This parameter is allowed or scope ends only with this test-->
+    <classes>
+      <class name="test.test1"> <methods>
+      <exclude name="Demo.*"></exclude>  <!-- Using Regular expression to exclude/include multiple testcases in a single shot -->
+      </methods></class>
+      <class name="test.test2"/>
+    </classes>
+  </test>
+   
+  <test name="Car Loan">
+  <parameter name="carLoan" value="CarLoanfromBajajFinance.com"/>
+  <parameter name="APIKey" value="123456@key"/>
+  <classes>
+  <class name="test.test3">
+  <methods>
+  <exclude name="WebLoginCarLoan()"/>
+  </methods>
+  </class>
+  </classes>
+  </test>
+  
+  <test name="Home Loan">
+  <classes>
+  <class name="test.test4">
+<!--  <methods><include name="APILoginHomeLoan()"/></methods>-->
+  </class>
+  </classes>
+  </test>
+  
+</suite> 
