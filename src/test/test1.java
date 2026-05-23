@@ -22,6 +22,11 @@ public class test1 {
 		System.out.println("Byeeee");
 		Assert.assertTrue(false);
 	}
+	@Test
+	public void Demo9() {
+		System.out.println("Byeeee");
+		Assert.assertTrue(false);
+	}
 	
 	@Test
 	public void AnotherDemo3() {

@@ -12,6 +12,13 @@ public void Demo5()
 	System.out.println("welcome to the git practice session");
 	System.out.println("This is second developer project");
 }
+	@Test
+	public void Demo8()
+	{
+		System.out.println("namasteeee");
+		System.out.println("welcome to the git practice session");
+		System.out.println("This is second developer project");
+	}
 	
 	@AfterTest      //This is will be executed with last priority inside the module/folder where it is defined
 	public void LastPriority()
